@@ -1,6 +1,12 @@
 .idea/
+.venv/
+venv/
 data/faces/
+data/model/
 data/*.db
 excel/
+*.xlsx
 __pycache__/
 *.pyc
+# Nested duplicate clone left in the working tree
+/FaceAttendance_System/
